@@ -8,31 +8,31 @@ rust-version = "1.70"
 strip = true
 
 [dependencies]
-actix-cors = "0.7.1"
-anyhow = "1.0.99"
-axum = { version = "0.8.4", features = ["multipart"] }
-bytes = "1.10.1"
-chrono = "0.4.31"
+actix-cors = "0.6.5"
+anyhow = "1.0.105"
+axum = { version = "0.7.9", features = ["multipart"] }
+bytes = "1.12.2"
+chrono = "0.4.45"
 console = "0.16.0"
-dirs = "6.0.0"
-env_logger = "0.11.8"
+dirs = "7.0.0"
+env_logger = "0.10.2"
 futures = "0.3.31"
 human_bytes = "0.4"
 json = "0.12.4"
 libsqlite3-sys = { version = "*", features = ["bundled"] }
-local-ip-address = "0.6.5"
+local-ip-address = "0.6.13"
 log = "^0.4"
 mime_guess = "2.0.5"
 qrcode = { version = "0.14.1", default-features = false }
-rust-embed = "8.7.2"
+rust-embed = "8.11.0"
 serde = { version = "1.0", features = ["derive"] }
-serde_derive = "1.0.219"
-serde_json = "1.0.143"
+serde_derive = "1.0.228"
+serde_json = "1.0.149"
 sqlx = { version = "0.8.6", features = ["runtime-tokio", "sqlite"] }
-tokio = { version = "1.47.1", features = ["full", "tracing"] }
-tokio-util = { version = "0.7.16", features = ["full", "time"] }
-tower-http = { version = "0.6.6", features = ["fs", "cors"] }
 time = "0.3.41"
+tokio = { version = "1.47.5", features = ["full", "tracing"] }
+tokio-util = { version = "0.7.16", features = ["full", "time"] }
+tower-http = { version = "0.7.1", features = ["fs", "cors"] }
 
 # [workspace.metadata.cross.target.x86_64-unknown-linux-gnu]
 # # Install libssl-dev:arm64, see <https://github.com/cross-rs/cross/blob/main/docs/custom_images.md#adding-dependencies-to-existing-images>
